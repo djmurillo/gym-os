@@ -1,19 +1,9 @@
+import { RegisterForm } from "@/components/auth/register-form";
+
+export const metadata = {
+  title: "Create Account — GymFlow",
+};
+
 export default function RegisterPage() {
-  return (
-    <div className="flex min-h-dvh items-center justify-center">
-      <div className="w-full max-w-sm space-y-6 px-4">
-        <div className="space-y-2 text-center">
-          <h1 className="text-2xl font-semibold tracking-tight">
-            Create an account
-          </h1>
-          <p className="text-sm text-muted-foreground">
-            Get started with GymFlow
-          </p>
-        </div>
-        <p className="text-center text-sm text-muted-foreground">
-          Registration form coming in Step 1.2
-        </p>
-      </div>
-    </div>
-  );
+  return <RegisterForm />;
 }
