@@ -18,7 +18,7 @@ export default async function MemberPage() {
           </p>
         </div>
         <form action={logout}>
-          <Button variant="outline" size="sm" data-testid="logout-button">
+          <Button type="submit" variant="outline" size="sm" data-testid="logout-button">
             Sign out
           </Button>
         </form>
