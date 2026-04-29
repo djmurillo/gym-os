@@ -1,0 +1,1 @@
+ALTER TABLE "locations" ADD COLUMN "auto_timeout_minutes" integer DEFAULT 720 NOT NULL;

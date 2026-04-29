@@ -1,5 +1,5 @@
 import { config } from "dotenv";
-config({ path: ".env.local" });
+config({ path: ".env" });
 
 import { drizzle } from "drizzle-orm/postgres-js";
 import postgres from "postgres";
@@ -8,7 +8,7 @@ import { tenants, locations } from "./schema";
 async function seed() {
   const connectionString = process.env.DATABASE_URL;
   if (!connectionString) {
-    console.error("ERROR: DATABASE_URL is not set in .env.local");
+    console.error("ERROR: DATABASE_URL is not set in .env");
     process.exit(1);
   }
 
@@ -37,7 +37,7 @@ async function seed() {
     })
     .returning({ id: locations.id });
 
-  console.log("Seed complete! Add these to your .env.local:\n");
+  console.log("Seed complete! Add these to your .env:\n");
   console.log(`DEFAULT_TENANT_ID=${tenant.id}`);
   console.log(`DEFAULT_LOCATION_ID=${location.id}`);
 
