@@ -43,6 +43,9 @@ export function LoginForm() {
       }
     >
       <form action={formAction} className="space-y-4">
+        {searchParams.get("next") && (
+          <input type="hidden" name="next" value={searchParams.get("next")!} />
+        )}
         <div className="space-y-2">
           <Label htmlFor="email">Email</Label>
           <Input

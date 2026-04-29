@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { LayoutDashboard, MapPin, LogOut, Menu } from "lucide-react";
+import { LayoutDashboard, MapPin, Users, ClipboardCheck, LogOut, Menu } from "lucide-react";
 import { logout } from "@/lib/auth/actions";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
@@ -17,6 +17,8 @@ import {
 
 const navItems = [
   { href: "/admin", label: "Dashboard", icon: LayoutDashboard },
+  { href: "/admin/members", label: "Members", icon: Users },
+  { href: "/admin/attendance", label: "Attendance", icon: ClipboardCheck },
   { href: "/admin/location", label: "Location", icon: MapPin },
 ];
 

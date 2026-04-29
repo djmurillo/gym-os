@@ -54,6 +54,11 @@ export async function login(
     return { message: "An unexpected error occurred" };
   }
 
+  const next = formData.get("next") as string | null;
+  if (next && next.startsWith("/")) {
+    redirect(next);
+  }
+
   const profile = await getProfileByUserId(user.id);
   const destination = profile?.role === "admin" ? "/admin" : "/member";
 

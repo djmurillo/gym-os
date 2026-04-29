@@ -68,6 +68,7 @@ export const locations = pgTable("locations", {
   address: text("address"),
   city: varchar("city", { length: 100 }),
   capacity: integer("capacity"),
+  autoTimeoutMinutes: integer("auto_timeout_minutes").default(720).notNull(),
   isActive: boolean("is_active").default(true).notNull(),
   createdAt: timestamp("created_at", { withTimezone: true })
     .defaultNow()
